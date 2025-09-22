@@ -36,7 +36,7 @@ Calculator/
 1. Clone or download this repository.
 ```bash
 git clone [https://github.com/manishrajupreti/Calculator.git](https://github.com/manishrajupreti/Calculator.git)
-cd mywebsite
+cd Calculator
 ```
 2. Open `index.html`.
 3. Start live server.
