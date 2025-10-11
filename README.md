@@ -32,7 +32,7 @@ Calculator/
 
 ---
 
-## 🛠️ Setup & Usage
+## Setup & Usage
 1. Clone or download this repository.
 ```bash
 git clone [https://github.com/manishrajupreti/Calculator.git](https://github.com/manishrajupreti/Calculator.git)
